@@ -17,7 +17,7 @@ Home Assistant `qnap_qsw` integration), tested against a fake switch.
 Not the QNAP NAS integration (QTS / QuTS hero), which is another one. PoE is
 not read.
 
-Unofficial integration, not affiliated with QNAP.
+QNAP and its logo are trademarks of QNAP Systems, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by QNAP Systems, Inc.
 
 - User documentation: [English](docs/en.md), [français](docs/fr.md).
 - Status, decisions and next steps: [TODO.md](TODO.md).

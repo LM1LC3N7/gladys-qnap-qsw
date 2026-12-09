@@ -28,7 +28,7 @@ another integration of the store.
 > against a fake switch only. Tell on the Gladys forum what works and what
 > does not, with the model and the QSS version.
 
-Unofficial integration, not affiliated with QNAP.
+QNAP and its logo are trademarks of QNAP Systems, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by QNAP Systems, Inc.
 
 ## Before you start
 

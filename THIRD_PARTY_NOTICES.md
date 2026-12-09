@@ -31,3 +31,5 @@ the credentials; only the board and the port status are needed, the other
 routes never block a reading; the physical ports are those numbered up to
 `PortNum`; a byte counter going back gives no rate (aioqsw would give a
 negative one).
+
+QNAP and its logo are trademarks of QNAP Systems, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by QNAP Systems, Inc.

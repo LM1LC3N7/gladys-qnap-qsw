@@ -140,3 +140,4 @@ up to date at the end of every milestone.
   any device value.
 - **User-Agent**: `gladys-qnap-qsw (+https://github.com/LM1LC3N7/gladys-qnap-qsw)`,
   never a browser's.
+- Logo (2026-12-09): official, from the header of qnap.com (assets/img/header/2025/qnap-logo.svg); the website terms of use only carry a general no-reuse clause for the site content (no clause on logos or brand rules found); owner QNAP Systems, Inc. read in the footer of qnap.com.

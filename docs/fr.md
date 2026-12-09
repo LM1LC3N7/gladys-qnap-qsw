@@ -30,7 +30,7 @@ une autre intégration du store.
 > n'a été testée que contre un faux commutateur. Dites sur le forum Gladys ce
 > qui marche et ce qui ne marche pas, avec le modèle et la version de QSS.
 
-Intégration non officielle, sans lien avec QNAP.
+QNAP et son logo sont des marques de QNAP Systems, Inc. Cette intégration est non officielle, sans lien avec QNAP Systems, Inc. ni approuvée par QNAP Systems, Inc.
 
 ## Avant de commencer
 
