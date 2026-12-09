@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of QNAP (with its trademark notice)
@@ -35,6 +37,7 @@ the notes of the version's GitHub Release.
   HTTP when the address starts with `http://`.
 - A Reboot button, off by default, at most one every 10 minutes.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-qnap-qsw/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-qnap-qsw/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-qnap-qsw/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-qnap-qsw/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-qnap-qsw/releases/tag/v0.1.1
